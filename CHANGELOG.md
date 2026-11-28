@@ -1,5 +1,20 @@
 # Changelog
 
+## v1.00 (2026-11-28) — final release
+
+**Text size**
+- Larger, taller font (width **24** / height **28**) in story dialogue (map and intermission), backlog, battle quotes and the prologue scroll (line spacing 28).
+- Original size (20) in Library and glossary term popups, Objectives, menus, stats screens and button footers, so columns and labels no longer overlap.
+- Dialogue and cards re-wrapped for the new sizes.
+
+**Fixes**
+- Battle: the attacking unit's name is no longer drawn above its frame.
+- Prologue: line spacing adjusted for the larger font.
+
+**Patches**: `SRWOGG_EN_v1.00.xdelta` (from the Japanese ISO), `SRWOGG_EN_RC01_to_v1.00.xdelta` and `SRWOGG_EN_RC02_to_v1.00.xdelta`. Result MD5: `f8f79d571bceaa2567dbc5d2fdefafb0`.
+
+**Known issues**: #84 (HP/EN labels drawn twice in Unit Stats — original game behaviour, won't fix), #129 (Special Ammo title slightly off-centre).
+
 ## RC02 (2026-11-08) — release candidate
 
 Polish pass on RC01 based on tester screenshots.
